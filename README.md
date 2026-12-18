@@ -5,6 +5,10 @@ its own finger — kick on the thumb, hi-hats on the pinky.
 
 Everything runs in the browser. Nothing gets uploaded.
 
+**▶ Try it live:** [hassanuwu.github.io/drummer](https://hassanuwu.github.io/drummer/)
+
+<p align="center"><img src="https://github.com/user-attachments/assets/d76ac3a8-2867-49e1-8ccb-d8a8a3a218a9" alt="Table Drummer: a 3D hand drumming along to a demo loop" width="100%"></p>
+
 ## The idea
 
 On the bus home from uni I noticed I was tapping the seat in front of me to
